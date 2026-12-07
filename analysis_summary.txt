@@ -1,0 +1,7 @@
+STUDENT PERFORMANCE ANALYSIS
+===================================
+Total Students: 10
+Missing Values Found: 1
+Class Average: 75.13
+Top Performer: Fathima
+Lowest Performer: Hari
